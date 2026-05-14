@@ -1,0 +1,14 @@
+.env
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.omx/
+triage_app/.DS_Store
+triage_form/.DS_Store
+triage_form/rendered/.DS_Store
+
+# Not needed for deploying the web prototype.
+form_output_sample.pdf
+references/
+triage_form/

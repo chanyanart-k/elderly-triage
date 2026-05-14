@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>แบบประเมินผู้สูงอายุ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="side-panel">
+        <div>
+          <p class="eyebrow">Elder Triage</p>
+          <h1>แบบประเมินผู้สูงอายุ</h1>
+          <p class="intro">เลือกหัวข้อจากเมนู แล้วกดคำตอบที่ตรงกับผู้สูงอายุ ระบบจะสรุปคะแนนและภาพรวมให้อัตโนมัติ</p>
+        </div>
+
+        <label class="select-label" for="formSelect">ไปยังแบบฟอร์ม</label>
+        <select id="formSelect" class="form-select"></select>
+
+        <div class="progress-wrap">
+          <div class="progress-copy">
+            <span id="progressText">0%</span>
+            <span>ความครบถ้วน</span>
+          </div>
+          <div class="progress-track">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <button id="summaryButton" class="summary-button" type="button">ดูหน้าสรุปผล</button>
+      </aside>
+
+      <section class="content-panel">
+        <div id="formView"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
